@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f2">
+    <meta name="description" content="A welcoming volunteer management dashboard for your community.">
+    <title>Goodwell | Volunteer hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <a class="brand" href="#dashboard" aria-label="Goodwell home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 32 32" fill="none"><path d="M16 27S4 20.2 4 11.6C4 7.9 6.8 5 10.3 5c2.4 0 4.5 1.4 5.7 3.4C17.2 6.4 19.3 5 21.7 5 25.2 5 28 7.9 28 11.6 28 20.2 16 27 16 27Z" fill="currentColor"/><path d="M9 16h4l2-4 3.1 8 2-4H25" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span>goodwell<span class="brand-period">.</span></span>
+            </a>
+
+            <div class="workspace-label">WORKSPACE</div>
+            <nav class="primary-nav" aria-label="Main navigation">
+                <a class="nav-link is-active" href="#dashboard">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+                    <span>Overview</span>
+                </a>
+                <a class="nav-link" href="#opportunities">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3.5v3M16 3.5v3M3.5 9.5h17M8 13h3M8 16h7"/></svg>
+                    <span>Opportunities</span>
+                    <span class="nav-count">4</span>
+                </a>
+                <a class="nav-link" href="#volunteers">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20M10 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM16 4.2a3.5 3.5 0 0 1 0 6.7M17.5 15h.5a3.5 3.5 0 0 1 3.5 3.5V20"/></svg>
+                    <span>Volunteers</span>
+                </a>
+                <a class="nav-link" href="#impact">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5h16M6.5 16V10M12 16V5M17.5 16v-8"/></svg>
+                    <span>Community impact</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="help-card">
+                    <div class="help-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.8 9.3a2.3 2.3 0 1 1 3.8 1.7c-.9.7-1.6 1-1.6 2.2M12 16.5h.01"/></svg>
+                    </div>
+                    <p>Need a hand?</p>
+                    <span>Our team is here to help.</span>
+                    <a href="mailto:hello@goodwell.org">Get in touch <span aria-hidden="true">→</span></a>
+                </div>
+                <button class="profile-button" type="button" aria-label="Signed in as Alex Morgan">
+                    <span class="avatar avatar-plum">AM</span>
+                    <span class="profile-copy"><strong>Alex Morgan</strong><small>Program coordinator</small></span>
+                    <svg class="profile-more" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content" id="dashboard">
+            <header class="topbar">
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+                <div class="breadcrumb"><span>Workspace</span><span class="breadcrumb-divider">/</span><strong>Overview</strong></div>
+                <div class="topbar-actions">
+                    <span class="today-label"><span class="status-dot"></span>All systems looking good</span>
+                    <button class="icon-button notification-button" type="button" aria-label="Notifications">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg>
+                        <span class="notification-dot"></span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="page-content">
+                <section class="welcome-row" aria-labelledby="welcomeTitle">
+                    <div>
+                        <p class="eyebrow"><span class="sun-icon" aria-hidden="true">✳</span> FRIDAY, NOVEMBER 27, 2026</p>
+                        <h1 id="welcomeTitle">Good morning, Alex <span aria-hidden="true">☀️</span></h1>
+                        <p class="welcome-subtitle">A little progress adds up to a lot of good. Here’s your community at a glance.</p>
+                    </div>
+                    <button class="button button-primary" type="button" data-open-registration>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                        Add a volunteer
+                    </button>
+                </section>
+
+                <section class="stats-grid" aria-label="Community summary">
+                    <article class="stat-card">
+                        <div class="stat-top"><span class="stat-label">Active volunteers</span><span class="stat-icon mint">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20M10 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM16 4.2a3.5 3.5 0 0 1 0 6.7M17.5 15h.5a3.5 3.5 0 0 1 3.5 3.5V20"/></svg>
+                        </span></div>
+                        <div class="stat-value" id="volunteerCount">248</div>
+                        <div class="stat-foot"><span class="trend-up">↑ 12%</span><span>vs. last month</span></div>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-top"><span class="stat-label">Hours contributed</span><span class="stat-icon peach">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>
+                        </span></div>
+                        <div class="stat-value">1,864<span class="stat-unit"> hrs</span></div>
+                        <div class="stat-foot"><span class="trend-up">↑ 8.4%</span><span>vs. last month</span></div>
+                    </article>
+                    <article class="stat-card">
+                        <div class="stat-top"><span class="stat-label">People reached</span><span class="stat-icon lilac">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10.5c0 5-8 10-8 10s-8-5-8-10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                        </span></div>
+                        <div class="stat-value">3,420</div>
+                        <div class="stat-foot"><span class="trend-up">↑ 18%</span><span>this quarter</span></div>
+                    </article>
+                    <article class="stat-card stat-card-highlight">
+                        <div class="stat-top"><span class="stat-label">Upcoming opportunities</span><span class="stat-icon sunshine">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2M6 6l1.5 1.5m9 9L18 18m0-12-1.5 1.5m-9 9L6 18"/><circle cx="12" cy="12" r="4"/></svg>
+                        </span></div>
+                        <div class="stat-value">12</div>
+                        <div class="stat-foot"><span class="stat-foot-copy">Find your next way to help</span><a href="#opportunities" class="text-link">Explore <span aria-hidden="true">→</span></a></div>
+                    </article>
+                </section>
+
+                <div class="content-grid">
+                    <section class="panel opportunities-panel" id="opportunities" aria-labelledby="opportunitiesTitle">
+                        <div class="panel-heading">
+                            <div><p class="section-kicker">MAKE A DIFFERENCE</p><h2 id="opportunitiesTitle">Upcoming opportunities</h2></div>
+                            <a class="subtle-link" href="#opportunities">View all <span aria-hidden="true">→</span></a>
+                        </div>
+                        <div class="opportunity-list">
+                            <article class="opportunity-card">
+                                <div class="event-date"><span>DEC</span><strong>01</strong></div>
+                                <div class="event-details">
+                                    <div class="event-meta"><span class="event-category category-green">COMMUNITY</span><span>·</span><span>9:00 AM – 12:00 PM</span></div>
+                                    <h3>Riverside Park Clean-up</h3>
+                                    <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10.5c0 5-8 10-8 10s-8-5-8-10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Riverside Park <span class="detail-separator">·</span> 8 spots left</p>
+                                </div>
+                                <button class="button button-outline event-join" type="button" data-event="Riverside Park Clean-up">Join</button>
+                            </article>
+                            <article class="opportunity-card">
+                                <div class="event-date date-lavender"><span>DEC</span><strong>03</strong></div>
+                                <div class="event-details">
+                                    <div class="event-meta"><span class="event-category category-purple">EDUCATION</span><span>·</span><span>2:00 PM – 4:00 PM</span></div>
+                                    <h3>After-school reading buddies</h3>
+                                    <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10.5c0 5-8 10-8 10s-8-5-8-10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Eastside Learning Center <span class="detail-separator">·</span> 3 spots left</p>
+                                </div>
+                                <button class="button button-outline event-join" type="button" data-event="After-school reading buddies">Join</button>
+                            </article>
+                            <article class="opportunity-card">
+                                <div class="event-date date-peach"><span>DEC</span><strong>06</strong></div>
+                                <div class="event-details">
+                                    <div class="event-meta"><span class="event-category category-orange">FOOD ACCESS</span><span>·</span><span>10:00 AM – 1:00 PM</span></div>
+                                    <h3>Community garden morning</h3>
+                                    <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10.5c0 5-8 10-8 10s-8-5-8-10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Maple Street Garden <span class="detail-separator">·</span> 5 spots left</p>
+                                </div>
+                                <button class="button button-outline event-join" type="button" data-event="Community garden morning">Join</button>
+                            </article>
+                        </div>
+                    </section>
+
+                    <section class="panel impact-panel" id="impact" aria-labelledby="impactTitle">
+                        <div class="panel-heading">
+                            <div><p class="section-kicker">YOUR COMMUNITY</p><h2 id="impactTitle">Impact this month</h2></div>
+                            <button class="icon-button more-button" type="button" aria-label="More impact options">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>
+                            </button>
+                        </div>
+                        <div class="impact-chart" role="img" aria-label="Volunteer hours are trending upward over the last six months">
+                            <div class="chart-summary"><strong>486 <span>hrs</span></strong><span class="chart-change">↑ 14.6%</span></div>
+                            <div class="chart-caption">Volunteer hours <span>compared to last month</span></div>
+                            <div class="chart" aria-hidden="true">
+                                <div class="chart-y-labels"><span>600</span><span>400</span><span>200</span><span>0</span></div>
+                                <div class="chart-plot">
+                                    <div class="chart-gridline line-one"></div><div class="chart-gridline line-two"></div><div class="chart-gridline line-three"></div><div class="chart-gridline line-four"></div>
+                                    <svg class="chart-line" viewBox="0 0 330 130" preserveAspectRatio="none">
+                                        <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#81b49a" stop-opacity=".27"/><stop offset="100%" stop-color="#81b49a" stop-opacity="0"/></linearGradient></defs>
+                                        <path class="chart-area" d="M0 104 C22 98 29 89 53 91 S82 79 106 83 S139 63 159 69 S193 57 212 59 S241 37 265 46 S302 29 330 15 V130 H0Z"/>
+                                        <path class="chart-stroke" d="M0 104 C22 98 29 89 53 91 S82 79 106 83 S139 63 159 69 S193 57 212 59 S241 37 265 46 S302 29 330 15"/>
+                                        <circle cx="330" cy="15" r="4.5"/>
+                                    </svg>
+                                    <div class="chart-x-labels"><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="impact-note"><span class="note-icon" aria-hidden="true">✦</span><p><strong>You’re making waves!</strong> Your team has reached 82% of its monthly volunteer-hours goal.</p></div>
+                    </section>
+                </div>
+
+                <section class="panel volunteers-panel" id="volunteers" aria-labelledby="volunteersTitle">
+                    <div class="panel-heading volunteers-heading">
+                        <div><p class="section-kicker">THE PEOPLE BEHIND THE GOOD</p><h2 id="volunteersTitle">Recent volunteers</h2></div>
+                        <div class="table-actions">
+                            <label class="search-box">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+                                <input id="volunteerSearch" type="search" placeholder="Search volunteers" aria-label="Search volunteers">
+                            </label>
+                            <button class="button button-outline add-small" type="button" data-open-registration><span aria-hidden="true">+</span> Add new</button>
+                        </div>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th scope="col">VOLUNTEER</th><th scope="col">AREA OF INTEREST</th><th scope="col">HOURS</th><th scope="col">STATUS</th><th scope="col">ACTIONS</th></tr></thead>
+                            <tbody id="volunteerTable">
+                                <tr><td><div class="person-cell"><span class="avatar avatar-peach">JL</span><span><strong>Jordan Lee</strong><small>jordan.lee@email.com</small></span></div></td><td><span class="interest-tag">Environment</span></td><td>32 hrs</td><td><span class="status-pill status-active"><span></span>Active</span></td><td><button class="row-more" type="button" aria-label="More options for Jordan Lee">···</button></td></tr>
+                                <tr><td><div class="person-cell"><span class="avatar avatar-blue">SK</span><span><strong>Sam Kim</strong><small>sam.kim@email.com</small></span></div></td><td><span class="interest-tag">Education</span></td><td>24 hrs</td><td><span class="status-pill status-active"><span></span>Active</span></td><td><button class="row-more" type="button" aria-label="More options for Sam Kim">···</button></td></tr>
+                                <tr><td><div class="person-cell"><span class="avatar avatar-yellow">RP</span><span><strong>Riley Patel</strong><small>riley.patel@email.com</small></span></div></td><td><span class="interest-tag">Food access</span></td><td>18 hrs</td><td><span class="status-pill status-pending"><span></span>Onboarding</span></td><td><button class="row-more" type="button" aria-label="More options for Riley Patel">···</button></td></tr>
+                            </tbody>
+                        </table>
+                        <p class="empty-state" id="emptySearch" hidden>No volunteers match your search.</p>
+                    </div>
+                    <div class="table-footer"><span>Showing <strong id="showingCount">3</strong> of <strong id="volunteerTotal">248</strong> volunteers</span><a href="#volunteers" class="subtle-link">View all volunteers <span aria-hidden="true">→</span></a></div>
+                </section>
+
+                <footer class="page-footer"><span>Made for people who show up. <span aria-hidden="true">♡</span></span><span>Goodwell Community Hub <span class="footer-divider">·</span> 2026</span></footer>
+            </div>
+        </main>
+    </div>
+
+    <div class="modal-backdrop" id="registrationModal" hidden>
+        <section class="registration-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription">
+            <button class="modal-close" type="button" data-close-registration aria-label="Close registration form">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+            <div class="modal-symbol" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M16 27S4 20.2 4 11.6C4 7.9 6.8 5 10.3 5c2.4 0 4.5 1.4 5.7 3.4C17.2 6.4 19.3 5 21.7 5 25.2 5 28 7.9 28 11.6 28 20.2 16 27 16 27Z" fill="currentColor"/></svg>
+            </div>
+            <p class="section-kicker">GROW YOUR COMMUNITY</p>
+            <h2 id="modalTitle">Welcome a volunteer</h2>
+            <p class="modal-description" id="modalDescription">Add someone new to your community. You can connect them with an opportunity right away.</p>
+            <form id="registrationForm">
+                <label for="volunteerName">Full name</label>
+                <input id="volunteerName" name="name" type="text" placeholder="e.g. Taylor Green" autocomplete="name" required>
+                <label for="volunteerEmail">Email address</label>
+                <input id="volunteerEmail" name="email" type="email" placeholder="e.g. taylor@email.com" autocomplete="email" required>
+                <label for="volunteerInterest">Area of interest</label>
+                <select id="volunteerInterest" name="interest" required>
+                    <option value="" disabled selected>Choose an area</option>
+                    <option>Environment</option>
+                    <option>Education</option>
+                    <option>Food access</option>
+                    <option>Community support</option>
+                    <option>Healthcare</option>
+                </select>
+                <input id="selectedEvent" name="event" type="hidden">
+                <button class="button button-primary modal-submit" type="submit">Add volunteer <span aria-hidden="true">→</span></button>
+            </form>
+        </section>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
